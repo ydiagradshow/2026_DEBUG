@@ -103,7 +103,7 @@
   .sheet-body { flex: 1; overflow-y: auto; padding: 28px 24px 40px; overscroll-behavior: contain; }
   .s-kicker { margin: 0 0 6px; font: 400 11px var(--mono); letter-spacing: .2em; color: var(--dim); }
   #s-name { margin: 0; font: 700 clamp(40px, 9vw, 56px)/1.05 var(--sans); letter-spacing: -0.02em; }
-  #s-title { margin: 18px 0 0; font: 600 19px/1.4 var(--sans); }
+  #s-title { margin: 18px 0 0; font: 600 19px/1.4 var(--sans); white-space: pre-line; } /* 👈 white-space 추가됨 */
   .sheet-body h3 { margin: 34px 0 10px; font: 700 11px var(--mono); letter-spacing: .2em; color: var(--dim);
                    padding-bottom: 8px; border-bottom: 1px solid var(--faint); }
   .sheet-body .txt p { margin: 0 0 1em; font: 400 15px/1.85 var(--sans); word-break: keep-all; white-space: pre-line; }
@@ -671,7 +671,7 @@ const ARTISTS = [
     name: '정현준',
     x: 1062,
     y: 362,
-    title: '저도..\n\n제가 왜 사람만 보면 재채기를 하는지 \n모르겠어요...',
+    title: '저도...\n왜 사람만 보면 재채기를 하는지\n모르겠어요...', /* 👈 줄바꿈 적용됨 */
     link: 'https://junghyunjun.com/',
     note: '기계가 인간을 대체하는 시대라지만,\n기계에게 굳이 탑재할 이유조차 없는 것이 있다.\n\n바로 살아 있는 생물만이 겪는 통제 불가능한 신체 반응이다. \n\n이것이 기계에게 일어나면 어떨까? \n\n그래서 사람 알러지를 앓는 분무기를 만들었다. \n사람을 감지할 때마다 참지 못하고 재채기를 뿜어내는 \n이 기계는, \n고작 알러지 하나 때문에 \n꽤나 성가시고 인간적인 존재가 되었다.',
     desc: '반응형 키네틱 설치, \n2026, \nPLA, 알루미늄, 물, 수압 시스템, \n밀리미터파 센서, ESP32, \n400 × 400 × 1500(mm)\n\n \nInteractive Kinetic Installation,\n2026,\nPLA, Aluminum, Water, Hydraulic system,\nmmWave sensor, ESP32, \n400 × 400 × 1500(mm)'
